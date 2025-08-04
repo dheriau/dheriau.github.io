@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Metadata of the Webpage -->
+    <!-- Character-set Metadata -->
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- Viewport Metadata -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Description Metadata-->
+    <meta name="description" content="Portfolio Website" />
+    <!-- Author Metadata -->
+    <meta name="author" content="" />
+    <!-- Keyword Metadata -->
+    <meta name="keywords" content="derya, frontend," />
+    <!-- Webpage Logo -->
+    <link rel="shortcut icon" href="./assets/img/favicon.ico" />
+    <!-- Webpage Title -->
+    <title>Portfolio Website</title>
+
+    <!-- Import CSS: Main Stylesheet -->
+    <link rel="stylesheet" href="./assets/css/main.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <!-- Add this to your <head> for custom styles -->
+    <style>
+        .tech i,
+        .contents i,
+        .contents-right i {
+            font-size: 0.75em !important;
+            margin: 0 6px;
+            vertical-align: middle;
+            transition: transform 0.2s;
+        }
+
+        .fa-shopping-cart {
+            color: #ff9800;
+        }
+
+        .fa-box-open {
+            color: #4caf50;
+        }
+
+        .fa-tags {
+            color: #2196f3;
+        }
+
+        .fa-chart-bar {
+            color: #e91e63;
+        }
+
+        .fa-file-alt {
+            color: #9c27b0;
+        }
+
+        .fa-images {
+            color: #00bcd4;
+        }
+
+        .fa-edit {
+            color: #ffc107;
+        }
+
+        .fa-search {
+            color: #607d8b;
+        }
+
+        .fa-truck {
+            color: #795548;
+        }
+
+        .fa-warehouse {
+            color: #8bc34a;
+        }
+
+        .fa-credit-card {
+            color: #f44336;
+        }
+
+        .fa-users {
+            color: #3f51b5;
+        }
+
+        .fa-cogs {
+            color: #009688;
+        }
+
+        .fa-cloud {
+            color: #00bcd4;
+        }
+
+        .fa-chart-pie {
+            color: #ff5722;
+        }
+
+        .fa-shield-alt {
+            color: #607d8b;
+        }
+
+        .fa-database {
+            color: #3e2723;
+        }
+
+        .fa-paint-brush {
+            color: #2196f3;
+        }
+
+        .fa-image {
+            color: #e91e63;
+        }
+
+        .fa-pencil-alt {
+            color: #ffc107;
+        }
+
+        .fa-object-group {
+            color: #4caf50;
+        }
+
+        .user-projects picture img,
+        .user-projects picture source {
+            width: 90px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            margin-bottom: 10px;
+        }
+
+        .user-projects {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 32px;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .images-right,
+        .images-left {
+            flex: 0 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contents,
+        .contents-right {
+            flex: 1 1 250px;
+            min-width: 220px;
+            background: #fff;
+            border-radius: 14px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+            padding: 18px 22px;
+            margin: 0 8px;
+        }
+
+        @media (max-width: 700px) {
+            .user-projects {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .contents,
+            .contents-right {
+                padding: 12px 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="particles-js">
+        <div class="header">
+            <h1>
+                <span class="site-title">Derya Uludağ</span>
+                <span class="site-description">E-Commerce Product Management | Catalog & Content | Operations</span>
+            </h1>
+            <div class="header-icons">
+                <a aria-label="My LinkedIn Profile" target="_blank" href="https://www.linkedin.com/in/deryauludag/">
+                    <i class="icon fab fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a aria-label="My Github Profile" target="_blank" href="https://github.com/dheriau">
+                    <i class="icon fab fa-github" aria-hidden="true"></i>
+                </a>
+                <a aria-label="Send Email" href="mailto:dheriau@gmail.com" target="_blank">
+                    <i class="icon fas fa-envelope"></i>
+                </a>
+            </div>
+            <div class="header-links">
+
+            </div>
+        </div>
+        <a class="down" href="#about" data-scroll><i class="icon fa fa-chevron-down" aria-hidden="true"></i></a>
+    </div>
+
+    <!-- About Section -->
+    <section id="about">
+        <!-- User Introduction-->
+        <div class="user-details">
+            <h1>My Story</h1>
+            <picture>
+
+                <!--fotoğraf-->
+                <img src="resim123.jpg" alt="Professional Me" width="20%" style="border-radius: 50%" />
+            </picture>
+            <p>
+                I have been working in the field of e-commerce and digital content for many years. I have experience in product management, content management, creating website content and visuals, SEO processes, and digital operations. Throughout my career, I have actively contributed to strengthening the online presence of various brands and enhancing user experience.
+            </p>
+        </div>
+
+        <!-- User Specifics -->
+        <div class="user" style="text-align: center;">
+            <!-- Technology Stack #1: Product Management -->
+            <div class="tech">
+                <h2>Product Management</h2>
+                <i class="fa fa-shopping-cart" style="font-size: 0.75em; color: #ff9800;"></i>
+                <i class="fa fa-box-open" style="font-size: 0.75em; color: #4caf50;"></i>
+                <i class="fa fa-tags" style="font-size: 0.75em; color: #2196f3;"></i>
+                <i class="fa fa-chart-bar" style="font-size: 0.75em; color: #e91e63;"></i>
+                <p>Tools and concepts for product listing, inventory, pricing, and analytics in e-commerce.</p>
+            </div>
+
+            <!-- Technology Stack #2: Content Management -->
+            <div class="tech">
+                <h2>Content Management</h2>
+               
+                <i class="fa fa-images" style="font-size: 0.75em; color: #00bcd4;"></i>
+                <i class="fa fa-edit" style="font-size: 0.75em; color: #ffc107;"></i>
+                <i class="fa fa-search" style="font-size: 0.75em; color: #607d8b;"></i>
+                <i class="fa fa-code" style="font-size: 0.75em; color: #3e2723;"></i>
+                <p>Technologies for managing product content, visuals, SEO, and digital assets.</p>
+            </div>
+
+            <!-- Technology Stack #3: E-Commerce Operations -->
+            <div class="tech">
+                <h2>E-Commerce Operations</h2>
+                <i class="fa fa-truck" style="font-size: 0.75em; color: #795548;"></i>
+                <i class="fa fa-warehouse" style="font-size: 0.75em; color: #8bc34a;"></i>
+                <i class="fa fa-credit-card" style="font-size: 0.75em; color: #f44336;"></i>
+                <i class="fa fa-users" style="font-size: 0.75em; color: #3f51b5;"></i>
+                <p>Solutions for logistics, stock management, payments, and customer relations.</p>
+            </div>
+
+            <!-- Technology Stack #4: Design Tools -->
+            <div class="tech">
+                <h2>Design Tools Operations</h2>
+                <i class="fa fa-paint-brush" style="font-size: 0.75em; color: #2196f3;"></i>
+                <i class="fa fa-image" style="font-size: 0.75em; color: #e91e63;"></i>
+                <i class="fa fa-pencil-alt" style="font-size: 0.75em; color: #ffc107;"></i>
+                <i class="fa fa-object-group" style="font-size: 0.75em; color: #4caf50;"></i>
+                <p>My favorite tools for graphic design, illustration, editing, and creative work.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="user-details">
+            <h1>Featured Projects</h1>
+        </div>
+
+        <!-- User Project #1: DPT Data Platform -->
+        <div class="user-projects">
+            <div class="images-right">
+                <picture>
+                    <source type="image/webp" srcset="./dpt.png" alt="DPT Data Platform" />
+                    <img alt="DPT Data Platform" src="./dpt.png" />
+                </picture>
+            </div>
+            <div class="contents" style="text-align: center">
+                <h3>DPT Data Platform</h3>
+                <div>
+                    <i class="fa fa-database colored" style="font-size: 0.85em;"></i>
+                    <i class="fa fa-chart-bar colored" style="font-size: 0.85em;"></i>
+                    <i class="fa fa-cloud colored" style="font-size: 0.85em;"></i>
+                </div>
+                <p style="text-align: justify">
+                    DPT Data is a platform for managing, analyzing, and visualizing e-commerce and product data. It provides tools for data import, reporting, and dashboard creation, helping businesses make data-driven decisions and optimize their operations.
+                </p>
+                <a class="project-link" target="_blank" href="https://dptdata.com/">Check it out!</a>
+            </div>
+        </div>
+
+        <!-- User Project #2: ÜrünText Content Automation -->
+        <div class="user-projects">
+            <div class="images-left">
+                <picture>
+                    <source type="image/webp" srcset="./uruntext.png" alt="ÜrünText Content Automation" />
+                    <img alt="ÜrünText Content Automation" src="./uruntext.png" />
+                </picture>
+            </div>
+            <div class="contents-right" style="text-align: center">
+                <h3>ÜrünText Content Automation</h3>
+                <div>
+                    <i class="fa fa-file-alt colored" style="font-size: 0.85em;"></i>
+                    <i class="fa fa-cogs colored" style="font-size: 0.85em;"></i>
+                    <i class="fa fa-edit colored" style="font-size: 0.85em;"></i>
+                </div>
+                <p style="text-align: justify">
+                    ÜrünText is a web-based tool for automating product content creation and management. It helps e-commerce businesses generate SEO-friendly product descriptions, edit and organize content, and streamline their digital catalog processes.
+                </p>
+                <a class="project-link" target="_blank" href="https://uruntext.com">Check it out!</a>
+            </div>
+        </div>
+
+        <!-- My Work & Experience Section -->
+        <div class="user-details" style="margin-top:40px;">
+            <h2>My Work & Experience</h2>
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 32px;">
+                <!-- İş #1: E-Ticaret Ürün Yönetimi -->
+                <div style="background: #fff; border-radius: 14px; box-shadow: 0 2px 12px rgba(0,0,0,0.07); padding: 18px 22px; width: 260px; text-align: center;">
+                    <img src="eCommerce.webp" alt="DPT Data Platform" style="width:70px; height:70px; object-fit:cover; border-radius:12px; margin-bottom:10px;">
+                    <h4 style="margin-bottom:8px;">E-Commerce Data & Product Management</h4>
+                    <p style="font-size: 0.95em; text-align: justify;">
+                        Managed product catalogs, inventory, and pricing for e-commerce platforms. Performed data analysis, reporting, and dashboard creation to support business decisions and optimize
+                    </p>
+                </div>
+                <!-- İş #2: İçerik Otomasyonu -->
+                <div style="background: #fff; border-radius: 14px; box-shadow: 0 2px 12px rgba(0,0,0,0.07); padding: 18px 22px; width: 260px; text-align: center;">
+                    <img src="content.webp" alt="ÜrünText Content Automation" style="width:70px; height:70px; object-fit:cover; border-radius:12px; margin-bottom:10px;">
+                    <h4 style="margin-bottom:8px;">Content Automation & SEO</h4>
+                    <p style="font-size: 0.95em; text-align: justify;">
+                        Managed and automated product content creation, editing, and optimization for e-commerce platforms. Enhanced SEO strategies and digital asset management to improve online visibility and user engagement.
+                    </p>
+                </div>
+                <!-- İş #3: Tasarım ve Görsel Üretimi -->
+                <div style="background: #fff; border-radius: 14px; box-shadow: 0 2px 12px rgba(0,0,0,0.07); padding: 18px 22px; width: 260px; text-align: center;">
+                    <img src="aia.webp" alt="Adobe Photoshop" style="width:70px; height:70px; object-fit:cover; border-radius:12px; margin-bottom:10px;">
+                    <h4 style="margin-bottom:8px;">Graphic Design & Visuals</h4>
+                    <p style="font-size: 0.95em; text-align: justify;">
+                        Created product images, banners, and visual content for online stores using Adobe Photoshop and Illustrator.
+                    </p>
+                </div>
+                <!-- İş #4: Dijital Operasyonlar -->
+                <div style="background: #fff; border-radius: 14px; box-shadow: 0 2px 12px rgba(0,0,0,0.07); padding: 18px 22px; width: 260px; text-align: center;">
+                    <img src="digital2image.webp" alt="Visual Studio Code" style="width:70px; height:70px; object-fit:cover; border-radius:12px; margin-bottom:10px;">
+                    <h4 style="margin-bottom:8px;">Digital Operations & Automation</h4>
+                    <p style="font-size: 0.95em; text-align: justify;">
+                        Developed and maintained automation scripts, managed cloud operations, and improved workflow efficiency using modern digital tools.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; Github - Derya 2021</p>
+    </footer>
+
+    <!-- Import JS: Particles Theme -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <!-- Import JS: Sweet Scroll -->
+    <script src="./assets/js/sweet-scroll.min.js"></script>
+    <!-- Import JS: Google Analytics -->
+    <script src="./assets/js/google-analytics.js"></script>
+    <!-- Import JS: Main Script -->
+    <script src="./assets/js/main.js"></script>
+</body>
+
+</html>
